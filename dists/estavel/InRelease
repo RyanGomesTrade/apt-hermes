@@ -4,30 +4,30 @@ Hash: SHA512
 Architectures: amd64
 Codename: estavel
 Components: main
-Date: Sun, 29 Nov 2026 21:25:35 +0000
+Date: Sun, 29 Nov 2026 23:40:13 +0000
 Label: Caduceu OS
 Origin: Caduceu OS
 Suite: estavel
 MD5Sum:
- ba69db13013476423abc7e409329e37e             1456 Release
- 7d7326f496c7acb8fbb7d5a22c0d50b9             9186 main/binary-amd64/Packages
- e2493b09948b1dcd818cf05115d363a1             3227 main/binary-amd64/Packages.gz
+ 13e7d20b126ea689f1e012c9d314650f             1456 Release
+ f05184884861492e5d0ee1d1e2e59854             9200 main/binary-amd64/Packages
+ a9ac1582a8ad50732c089a86286cea0c             3200 main/binary-amd64/Packages.gz
 SHA1:
- 13ad185caab7cf0ab9dd160f2451a2d24d4482e1             1456 Release
- fc33551dbacaf33331a4fcda22ed0a8041286c31             9186 main/binary-amd64/Packages
- 4f9a553ffe05200af48ec955b6e42ad409e14822             3227 main/binary-amd64/Packages.gz
+ f165c9649a9ed48fc430066d7d1ff707e3f11a21             1456 Release
+ c497c9b114dac6c16fdb07e5b29695a4e1c07c86             9200 main/binary-amd64/Packages
+ 9d46a8fa2df4063aacb811e0280e6ce1e8b9c04a             3200 main/binary-amd64/Packages.gz
 SHA256:
- ccc90590f8b3efc02972f83032418cc132cfa8180c523c69ee2437f809e7036d             1456 Release
- 01874e46c8098dbc10b9daa84eed7af510c0690d760bd243be4b569dd1c8029b             9186 main/binary-amd64/Packages
- 17743172ca9e11e5cbc1a77ce5e870788cc14b6c315ff4cc90f07a645f95bdec             3227 main/binary-amd64/Packages.gz
+ f1488f07aabbd8e7950a3deebfd987d69583f73e8d574481817883e2d9573078             1456 Release
+ 4db6227d44d53732d46609e4ff6d5736e3d7a88a560978d22dbffd1a611d63be             9200 main/binary-amd64/Packages
+ 5497f79b3d0e61cd884f417d33afaee8087c474faf1e2d7169d538d77de1c6ed             3200 main/binary-amd64/Packages.gz
 SHA512:
- bc96b6e613bcd33daa078c2f9ed74148300aeb88d9675b6eec2020b5fe4473983f5fc1b6897db2fe65c8f8b58b4cc7ab970fd7a369b94fcc964bb3d77ea8d7a2             1456 Release
- f89f42468bf515ae4f4265853f4bbdf1d88349a96917c4081f95917112463135c09c336bc3f9b51602a875e9c7cd4e455a26d5dedbaec7987e7e8a8cfe1a642e             9186 main/binary-amd64/Packages
- c61e73b367f5f951ebd5537515181a4ac168a6e4fb4bd0fc194cfffa077524b6715722d934ea1b5421d263412d1c6dad453ce92297cbc76b33f57d6fb1df8203             3227 main/binary-amd64/Packages.gz
+ e7385d34b4708e738c346830ac1ea6135b7186f65d5607ccd0910fa7062878d2fdbf8ecae7d4fb653f64f29e756b2c904cc507c198e7f686d6cffabc487e6971             1456 Release
+ ed14fb23d31a8491f59fd3099623a8bbb68dbc885090e49266984bf2af934d0d87ae1c1a2af80c2e30ec27f485d2145f79a8e6fde425e1c5980abf48d5348ca8             9200 main/binary-amd64/Packages
+ c7cf7e73bb66182631cf2008fe9e86eda2d83b4d75fa0afbc29418c9f08e6eaffffcaa9cabbef91bf513814cb1f675b40a7ec91ae43a0157a42b1aa9ecbef87b             3200 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQDOlD6AETLrMHwTTi/OGvQwN8hbwUCawyYUAAKCRC/OGvQwN8h
-byfdAQDsEkrjhc92jnEbSKqB2KRarGxj0Rjf7XxfKOkhqO/qUAEA/uRFU7dMvWoU
-0hqTT+9FhYfExHuHWodc5tNjCVG8ewc=
-=m3lf
+iHUEARYKAB0WIQQDOlD6AETLrMHwTTi/OGvQwN8hbwUCawy33QAKCRC/OGvQwN8h
+bzHBAP9PF0ocgYp1vq0CPGOkV8OSR7a9D5Vr+8ODQAXQDrz+SAEA+r26FoPRFZeI
+ZoP40UrBmudYAZ0D2GEK4e+UaEfnlw4=
+=GC1v
 -----END PGP SIGNATURE-----
