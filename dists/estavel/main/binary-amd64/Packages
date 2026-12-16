@@ -1,25 +1,5 @@
 Package: caduceu-apps
 Architecture: amd64
-Version: 0.15.0
-Priority: optional
-Section: misc
-Maintainer: Caduceu OS <caduceu@localhost>
-Installed-Size: 652
-Depends: libc6, libgtk-3-0t64, libglib2.0-0t64, libcairo2, libcurl3t64-gnutls, libzip5, libsqlite3-0, libnotify4, libjson-glib-1.0-0, xdg-utils
-Filename: pool/main/caduceu-apps_0.15.0_amd64.deb
-Size: 169220
-MD5sum: fdfea740077d090ccd76d3f187b9b556
-SHA1: 66557a78a02f76aca5f4c6ccc04d944ab878737f
-SHA256: 6b9ade53765eb8b183802a7cfae47d4a34d2bfdaa0a7c40b4fad6dd4a3ed7bf4
-SHA512: 3ccfed2a95be6bde31a70c32fb1b4f6f4ce30b527b8c74c7c2fa2bfb6c3d8d92b7b4847631f4749bdfc2f8da813452ab5bfa969ba6a73b5b357762037ba6a22e
-Description: apps financeiros do Caduceu OS (Hermes Equity)
- hq-equity mostra o dossiê das empresas da B3 com dados públicos e gratuitos (CVM,
- B3, Banco Central) guardados numa base local. hq-equity-atualizar mantém a base
- sozinho todo dia, pelo timer de usuário do systemd. Inclui o tema hq-ui e a
- galeria de componentes do design system.
-
-Package: caduceu-apps
-Architecture: amd64
 Version: 0.15.1
 Priority: optional
 Section: misc
@@ -38,24 +18,25 @@ Description: apps financeiros do Caduceu OS (Hermes Equity)
  sozinho todo dia, pelo timer de usuário do systemd. Inclui o tema hq-ui e a
  galeria de componentes do design system.
 
-Package: caduceu-hermes
+Package: caduceu-apps
 Architecture: amd64
-Version: 0.15.0
+Version: 0.15.2
 Priority: optional
 Section: misc
 Maintainer: Caduceu OS <caduceu@localhost>
-Installed-Size: 88
-Depends: libc6, libgtk-3-0t64, libglib2.0-0t64, libsecret-1-0, gnome-keyring, git, nodejs, npm
-Filename: pool/main/caduceu-hermes_0.15.0_amd64.deb
-Size: 13860
-MD5sum: 8ed56d9c281fb200620c9002c7852804
-SHA1: 74e1a40c410de25502b83056471b2aa71ad7bc02
-SHA256: e71c7d0118cf5bf2647f0dc1dc81b98fb3bdc62eb7c27f868629ec7c1d4410ad
-SHA512: abd98d31b627eecc3d65c3c00c574763dc611ca8a938c35983d5f795dab90b570660b2e4ba66161d41e2d1ecca0205424b2f9fdec306e9ded2c7d2711802eb76
-Description: lançador do Hermes Quant Lab no Caduceu OS
- hq-hermes sobe a API e o front do Hermes pré-instalado em /opt/hermes, abre o
- navegador, atualiza pela main do GitHub e encerra tudo ao fechar a janela.
- Inclui o ajudante de credencial do Git que guarda o login no chaveiro do sistema.
+Installed-Size: 664
+Depends: libc6, libgtk-3-0t64, libglib2.0-0t64, libcairo2, libcurl3t64-gnutls, libzip5, libsqlite3-0, libnotify4, libjson-glib-1.0-0, xdg-utils
+Filename: pool/main/caduceu-apps_0.15.2_amd64.deb
+Size: 171144
+MD5sum: 5666f540948e53b43be820bd6a3a9740
+SHA1: eae4181719484423489198dd9215d50efcef737b
+SHA256: 705bcb316486e6f14c2433cd5f325260c8f383327939aa4608562c3841060ff9
+SHA512: e66ebbe449e107acea076950c3d78f25a04983be5acff37abc94a887b9ee8bf677414b3b2744da233d26dbfc53d9f2690a5b18b2a1fd20d699897eaa783954bf
+Description: apps financeiros do Caduceu OS (Hermes Equity)
+ hq-equity mostra o dossiê das empresas da B3 com dados públicos e gratuitos (CVM,
+ B3, Banco Central) guardados numa base local. hq-equity-atualizar mantém a base
+ sozinho todo dia, pelo timer de usuário do systemd. Inclui o tema hq-ui e a
+ galeria de componentes do design system.
 
 Package: caduceu-hermes
 Architecture: amd64
@@ -76,26 +57,24 @@ Description: lançador do Hermes Quant Lab no Caduceu OS
  navegador, atualiza pela main do GitHub e encerra tudo ao fechar a janela.
  Inclui o ajudante de credencial do Git que guarda o login no chaveiro do sistema.
 
-Package: caduceu-identidade
-Architecture: all
-Version: 0.15.0
+Package: caduceu-hermes
+Architecture: amd64
+Version: 0.15.2
 Priority: optional
 Section: misc
 Maintainer: Caduceu OS <caduceu@localhost>
-Installed-Size: 2160
-Depends: fontconfig, plymouth, xfce4-genmon-plugin
-Recommends: papirus-icon-theme, lightdm-gtk-greeter, xfce4-terminal, xfce4-panel, xdg-utils, xfce4-whiskermenu-plugin, xfce4-notifyd
-Conflicts: desktop-base
-Filename: pool/main/caduceu-identidade_0.15.0_all.deb
-Size: 454800
-MD5sum: c4e177b8ec90ed84543fab787b1d9ae3
-SHA1: f515092433618a59693d9b61a8e74d9c2d5afdc0
-SHA256: 515a9925608b33d728112672f246eb4d9a3196d7de36336fba697bc80d6094b6
-SHA512: 54e06616adeba89557c30baac64e3edf46a63c1f66e4f4405544a631eeb969fb1e3dcf73b19b1c615de3ad9e74a870cb91960cd07950c257aa2d126b27eb5162
-Description: identidade visual do Caduceu OS
- Tema GTK3 e xfwm4 "Caduceu", fontes IBM Plex, logo e papéis de parede,
- telas de boot (GRUB e Plymouth) e de login, esquema de cores do terminal,
- prompt e padrões do Xfce para usuários novos.
+Installed-Size: 88
+Depends: libc6, libgtk-3-0t64, libglib2.0-0t64, libsecret-1-0, gnome-keyring, git, nodejs, npm
+Filename: pool/main/caduceu-hermes_0.15.2_amd64.deb
+Size: 13848
+MD5sum: 249bf9054be3ce6d2d6e374488aa6809
+SHA1: 03d3a10b28a12823e3670915f5cacbfb9a09063f
+SHA256: 795589092042494aabddf47bb0c7876cc291a5aa7cbd5bf8aedd063e7adf7d54
+SHA512: 62ab50807b578444806935902ec3010778cbf394debf3006c432cc805e1b0f7f116263539071290d21619a6dbf028da46aae10decb29ad5cde15cc1230f9d61d
+Description: lançador do Hermes Quant Lab no Caduceu OS
+ hq-hermes sobe a API e o front do Hermes pré-instalado em /opt/hermes, abre o
+ navegador, atualiza pela main do GitHub e encerra tudo ao fechar a janela.
+ Inclui o ajudante de credencial do Git que guarda o login no chaveiro do sistema.
 
 Package: caduceu-identidade
 Architecture: all
@@ -118,24 +97,26 @@ Description: identidade visual do Caduceu OS
  telas de boot (GRUB e Plymouth) e de login, esquema de cores do terminal,
  prompt e padrões do Xfce para usuários novos.
 
-Package: caduceu-sistema
+Package: caduceu-identidade
 Architecture: all
-Version: 0.15.0
+Version: 0.15.2
 Priority: optional
 Section: misc
 Maintainer: Caduceu OS <caduceu@localhost>
-Installed-Size: 128
-Depends: bash, git, iproute2, xrdp, xorgxrdp, openssh-server, ssh-askpass-gnome, dbus-bin
-Filename: pool/main/caduceu-sistema_0.15.0_all.deb
-Size: 8896
-MD5sum: c7f9a92a4048055659bfcfbda81893c1
-SHA1: f2f4fee97a7bd5eff2496fea2a5ce7db4b164f29
-SHA256: fa56e136fd5cb113865245bbe14f026ac290355bdf8b2c3e23179ce60b2e6dd8
-SHA512: d37a6990d5aafb701a162d7d1e889c300f218aa385808daebaa292cd1c5e68a38bdada62424bc86aca76e9e400a58a239a0ee319672aa4200043a17143f51027
-Description: comandos e configurações do sistema Caduceu OS
- Comandos hq-* (diagnóstico e ambiente do Hermes), sessão aprimorada do Hyper-V
- (xrdp no vsock com d-bus próprio), SSH só por chave, módulos do Hyper-V e o
- repositório apt do Caduceu, para o sistema instalado atualizar sem reinstalar.
+Installed-Size: 2160
+Depends: fontconfig, plymouth, xfce4-genmon-plugin
+Recommends: papirus-icon-theme, lightdm-gtk-greeter, xfce4-terminal, xfce4-panel, xdg-utils, xfce4-whiskermenu-plugin, xfce4-notifyd
+Conflicts: desktop-base
+Filename: pool/main/caduceu-identidade_0.15.2_all.deb
+Size: 454712
+MD5sum: 60cc6982f3026e5f33662ad9d3c8069f
+SHA1: 0161ac4a68e00805178876f4cb841f0cdb4249e6
+SHA256: 49afeb3ebfa881a3976bbd423f059b9430d343eaf286a67430a01460599e912d
+SHA512: 6c2fff4e32110e0a5b6e37496cb1a1833ba0fdfe6846259104f2bf4f0773bdc296c8401b6958e9d7bb685e8cc23bf67caf67c7d7c62010fa64765dab216f25cf
+Description: identidade visual do Caduceu OS
+ Tema GTK3 e xfwm4 "Caduceu", fontes IBM Plex, logo e papéis de parede,
+ telas de boot (GRUB e Plymouth) e de login, esquema de cores do terminal,
+ prompt e padrões do Xfce para usuários novos.
 
 Package: caduceu-sistema
 Architecture: all
@@ -156,22 +137,24 @@ Description: comandos e configurações do sistema Caduceu OS
  (xrdp no vsock com d-bus próprio), SSH só por chave, módulos do Hyper-V e o
  repositório apt do Caduceu, para o sistema instalado atualizar sem reinstalar.
 
-Package: caduceu
+Package: caduceu-sistema
 Architecture: all
-Version: 0.15.0
+Version: 0.15.2
 Priority: optional
-Section: metapackages
+Section: misc
 Maintainer: Caduceu OS <caduceu@localhost>
-Depends: caduceu-identidade (= 0.15.0), caduceu-hermes (= 0.15.0), caduceu-sistema (= 0.15.0), caduceu-apps (= 0.15.0)
-Filename: pool/main/caduceu_0.15.0_all.deb
-Size: 852
-MD5sum: 892ad090a1b33c570770b742ffe754c1
-SHA1: 17d60cb6405057c1310412113cf18baef03f7a84
-SHA256: 04ddedfc28ca52fd2f904b1d2faf98a76b2c337d731498d35866debde8135f2e
-SHA512: 5cceb8a6b685b53ed85606723c887aa1c4b3bc19d3c7a051669e2733b04dd500bbe144e44dab8f83c74117f550fb24c80650ffe13a8fabc9628355eda2c5479e
-Description: Caduceu OS (todos os pacotes do sistema)
- Instala e atualiza juntos, sempre na mesma versão, a identidade visual, o
- lançador do Hermes, os comandos e configurações do Caduceu OS e os apps financeiros.
+Installed-Size: 128
+Depends: bash, git, iproute2, xrdp, xorgxrdp, openssh-server, ssh-askpass-gnome, dbus-bin
+Filename: pool/main/caduceu-sistema_0.15.2_all.deb
+Size: 8916
+MD5sum: 1ee0e10414b08460c5e0410930a5b64a
+SHA1: bcaed210d02db5142670d8896af2a329d4164dfd
+SHA256: f20fdb970fdf946078bbf30d34cdf0a6b774eb78b460f41d4de08f9c295e9507
+SHA512: c12c1314b5852ba4c6b448042d9b3e87601df6f43cab843dcb2ca2811a3e182f2a71c3a68c7fc22065977ad70e15a9785c4ed3151b6defa1c77200e5fa8aea38
+Description: comandos e configurações do sistema Caduceu OS
+ Comandos hq-* (diagnóstico e ambiente do Hermes), sessão aprimorada do Hyper-V
+ (xrdp no vsock com d-bus próprio), SSH só por chave, módulos do Hyper-V e o
+ repositório apt do Caduceu, para o sistema instalado atualizar sem reinstalar.
 
 Package: caduceu
 Architecture: all
@@ -186,6 +169,23 @@ MD5sum: f81e269817d4b36a2a383ce4dfa6dba4
 SHA1: 540ec64e79938b2364002ff55a7c0e6e6389620b
 SHA256: 66d18caadb418aa03510b1d470265ba7255891ca919ac14d183549b933edc327
 SHA512: b81954149c5b335511d2424d97b9672d397cc50d985e7689de690b7d161aeb3da7c51daa4d32c3d4118048dfe9148fb3f58ee1f8343b60c531bb54bfc33010ee
+Description: Caduceu OS (todos os pacotes do sistema)
+ Instala e atualiza juntos, sempre na mesma versão, a identidade visual, o
+ lançador do Hermes, os comandos e configurações do Caduceu OS e os apps financeiros.
+
+Package: caduceu
+Architecture: all
+Version: 0.15.2
+Priority: optional
+Section: metapackages
+Maintainer: Caduceu OS <caduceu@localhost>
+Depends: caduceu-identidade (= 0.15.2), caduceu-hermes (= 0.15.2), caduceu-sistema (= 0.15.2), caduceu-apps (= 0.15.2)
+Filename: pool/main/caduceu_0.15.2_all.deb
+Size: 852
+MD5sum: 7c2a074a4fb1a2601d63270cc2a846c6
+SHA1: a1489e3689dd42fa65949ddfd351f3ed31245b17
+SHA256: 3fb0b7c1797f643e4d956eeb9e2cbfb82aed36c6e978978c04bcf70e463eac94
+SHA512: 21aef55534bd54ba40c92f26a70c4362ecd7aa1666ab4d24d08bbda463f4180bcae944c6c0df5e761d32ec724ff3b00fcc2d2da8d97614b54d46b0288fa2882a
 Description: Caduceu OS (todos os pacotes do sistema)
  Instala e atualiza juntos, sempre na mesma versão, a identidade visual, o
  lançador do Hermes, os comandos e configurações do Caduceu OS e os apps financeiros.
