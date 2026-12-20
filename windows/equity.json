@@ -1,10 +1,10 @@
 {
-  "versao": "0.26.0",
-  "zip": "equity-0.26.0.zip",
-  "sha256": "f16032cf6b9456fb737c34514c38ce9a0ca7e70cfb76086230da2811ec38142d",
-  "tamanho": 967657,
-  "runtime": "2026.12.2",
-  "runtime_zip": "runtime-2026.12.2.zip",
-  "runtime_sha256": "cac473aca0a2ae1db17c48be6d2a6c1f21085efea293e52ab7c110eddd222404",
-  "runtime_tamanho": 29807412
+  "versao": "0.27.0",
+  "zip": "equity-0.27.0.zip",
+  "sha256": "aa38da5933daa4308940e0e03de915cc382c566fb1563c7329eddfbdfe22e26d",
+  "tamanho": 990056,
+  "runtime": "2026.12.3",
+  "runtime_zip": "runtime-2026.12.3.zip",
+  "runtime_sha256": "67ca63663bcd01eccd42684a0d5e0eb806049943cafb95b97d297c0f804c8149",
+  "runtime_tamanho": 34063260
 }
