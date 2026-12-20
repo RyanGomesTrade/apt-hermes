@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: estavel
 Components: main
-Date: Sun, 20 Dec 2026 21:00:09 +0000
+Date: Sun, 20 Dec 2026 22:07:49 +0000
 Label: Caduceu OS
 Origin: Caduceu OS
 Suite: estavel
 MD5Sum:
- 82965adf0c63ee36904d15ebe53f3057             1456 Release
- a6f4ccc272fb652d138998e68f8f0a06             9450 main/binary-amd64/Packages
- 936edb3169a51c2aa615e4ae4dd5e34a             3270 main/binary-amd64/Packages.gz
+ 960ef23a790e35ea46f681a28d972176             1456 Release
+ 8bb85119522950bb24c4aeeac3637dd5             9450 main/binary-amd64/Packages
+ 23e916461008226bf27156123955a5d6             3274 main/binary-amd64/Packages.gz
 SHA1:
- 35cfa1feb365a78f6d2905fcc1e4e476407356bc             1456 Release
- 5166fec5e768717560ccb7e10c0773a85290ff8c             9450 main/binary-amd64/Packages
- 642b984b7c174f39cb13721b0251eef8320b5b63             3270 main/binary-amd64/Packages.gz
+ f25b7522f3afc35d6af56c513406946ca8351215             1456 Release
+ 756287ff6d696610116a447b957d6515d41c6887             9450 main/binary-amd64/Packages
+ c9429e43c23dde9b8c0cc940451a1a7dca7616e1             3274 main/binary-amd64/Packages.gz
 SHA256:
- 154d7f90a1e51011d66fa83acbab3c8e9af6825de7793b9e0f5ee457b8ac347d             1456 Release
- 52faf593aa00962078aa660c2ee652d03b2842c57d713c77fa8e4ad2e3dd284e             9450 main/binary-amd64/Packages
- 45597b9620ad1999894e088adcbd00fe11e760888eaba7b1a98164f676b98199             3270 main/binary-amd64/Packages.gz
+ 95c1305b555ab58f3ec410857b95a6d6edf98b7371e0ee744d02080a46b50155             1456 Release
+ 5a32959805d2d0a88589ddb6832f0b6d5ea0d10edd4ebb43d69efd94a4fa51f0             9450 main/binary-amd64/Packages
+ 3f3d60f1c2ac91aaef48348d4cdef76a7ccac2703ef7f89ed097371f04c7d879             3274 main/binary-amd64/Packages.gz
 SHA512:
- 0f268003c893f3f21d657e0d5d7c5c5d7d346ca4d19baa84d38521c88cf506daab296a9f7aad62b350d582f3168f6a1f39605042018c2a5dd2569426251cc243             1456 Release
- 6780a97af675e9cd0a5b67eccfc07387834c6beb0bf2a1fbe7d98dd6185d3bc7cb5848e51b42a9be5e8a1356ace0abd42fc1ea3868b91548c1554474e29721de             9450 main/binary-amd64/Packages
- b900c5acc6c67355f40d824fbbbe65f4267acff749e33fbaa0ffd6cedda611b03cd536093357cdfbf4d4e7f785d2cc7cb02cd7b1055a025dfb76a4973215b255             3270 main/binary-amd64/Packages.gz
+ a236a5f70d288cf0c56596d2088119ba81f0161ea4012563ecc1e98ee3e236d3256a73858ca93b6cbd4b7b691a991e4726b4198757f720dcb35a8ad4bd2ba016             1456 Release
+ cd9e5f8a75c8756b883ae448f4cce418ec2c121a3828d54510bc22936690d7f4375b6f0143656de463397651d6bf4bab6374342f37c8fab1132fc25119b51e32             9450 main/binary-amd64/Packages
+ 647f9d2e7a0cdc04ad8b3873745e4f19ed49af91149bd5f5aa9cfe6fee0591cdd4124ff01da2474807a7efa7c57f18e01262519c2acc1b962d81bc8072f47451             3274 main/binary-amd64/Packages.gz
