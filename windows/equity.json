@@ -1,8 +1,8 @@
 {
-  "versao": "0.32.0",
-  "zip": "equity-0.32.0.zip",
-  "sha256": "fdc23e01ac79545691aecc873c09aa68cd7519a9ed8f2fc366de394a626f85db",
-  "tamanho": 1043194,
+  "versao": "0.33.0",
+  "zip": "equity-0.33.0.zip",
+  "sha256": "9a6b3b99f3009fcd9c96141fe6b26dfa044854a37760ef84d09c460d95ba4650",
+  "tamanho": 1064490,
   "runtime": "2026.12.3",
   "runtime_zip": "runtime-2026.12.3.zip",
   "runtime_sha256": "67ca63663bcd01eccd42684a0d5e0eb806049943cafb95b97d297c0f804c8149",
